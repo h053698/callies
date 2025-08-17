@@ -2,6 +2,7 @@
 __pycache__/
 *.py[codz]
 *$py.class
+./private.key
 
 # C extensions
 *.so
